@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+selenium/
+
+# Pytest cache
+.pytest_cache/
+
+# Generated HTML reports
+reports/*.html
+
+# Failure screenshots
+screenshots/*.png
